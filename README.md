@@ -72,7 +72,7 @@ erDiagram
 
 A dedicated **Calendar table** was created so time-intelligence functions (same period last year) work correctly without missing dates.
 
-![Model View](images/model-view.png)
+![Model View](Images/Model View.png)
 
 ---
 
@@ -105,7 +105,7 @@ Previous Year Amount =
 YoY % =
     DIVIDE ( [Total Amount] - [Previous Year Amount], [Previous Year Amount] )
 ```
-*(Column and table names shown are illustrative. Match them to your model.)*
+*(Column and table names shown are illustrative.)*
 
 ---
 
