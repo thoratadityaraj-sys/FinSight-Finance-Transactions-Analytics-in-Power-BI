@@ -113,8 +113,8 @@ YoY % =
 
 ### Page 1: Overview Analysis
 ![Overview](Images/KPI.png)
-![Overview](Images/BY Gender.png)
-![Overview](Images/BY State.png)
+![Transactions](Images/BY%20Gender.png)
+![Transactions](Images/BY%20State.png)
 
 | Question | Visual |
 |---|---|
@@ -185,8 +185,5 @@ A detailed grid of every underlying record (ID, date, customer, type, status, se
     └── model-view.png
 ```
 
-## 🙏 Acknowledgements
-Built while following a Power BI finance-analytics tutorial. Dataset and business requirements provided with the course. All analysis wording and insights are my own.
-
 ## 👤 Author
-**Adityaraj Thorat** · [LinkedIn](your-link) · [Email](your-email)
+**Adityaraj Thorat** 
