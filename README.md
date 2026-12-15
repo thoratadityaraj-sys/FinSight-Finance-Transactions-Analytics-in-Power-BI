@@ -72,7 +72,7 @@ erDiagram
 
 A dedicated **Calendar table** was created so time-intelligence functions (same period last year) work correctly without missing dates.
 
-![Model View](Images/Model View.png)
+![Model View](Images/Model%20View.png)
 
 ---
 
