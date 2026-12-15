@@ -124,7 +124,7 @@ YoY % =
 | Gender split | Donut |
 
 ### Page 2: Transactions (drill-through)
-![Transactions](Images/Transactions Data.png)
+![Transactions](Images/Transactions%20Data.png)
 
 A detailed grid of every underlying record (ID, date, customer, type, status, segment, state, amount, fee, tax).
 
