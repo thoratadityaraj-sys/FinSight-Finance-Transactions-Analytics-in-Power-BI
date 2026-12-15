@@ -112,7 +112,9 @@ YoY % =
 ## 📈 Dashboard Pages
 
 ### Page 1: Overview Analysis
-![Overview](images/overview-dashboard.png)
+![Overview](Images/KPI.png)
+![Overview](Images/BY Gender.png)
+![Overview](Images/BY State.png)
 
 | Question | Visual |
 |---|---|
